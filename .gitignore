@@ -1,0 +1,11 @@
+# Temporary and system files
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Office Temp Files
+~$*.xlsx
+~$*.docx
+~$*.doc
+~$*.pbix
